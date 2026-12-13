@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقارير الوعي الفكري</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#hero" class="brand-logo" data-i18n="siteTitle">تقارير الوعي الفكري</a>
+
+            <nav class="top-nav">
+                <a href="#reports" data-filter-link="all" data-i18n="tabAll">الكل</a>
+                <a href="#reports" data-filter-link="national" data-i18n="tabNational">الوطن والمواطنة</a>
+                <a href="#reports" data-filter-link="peace" data-i18n="tabPeace">التسامح والسلام</a>
+                <a href="#reports" data-filter-link="digital" data-i18n="tabDigital">الأمان الرقمي</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="lang-toggle" class="action-btn">
+                    <span id="lang-text">English</span>
+                </button>
+                <button id="theme-toggle" class="action-btn icon-btn" aria-label="تغيير المظهر">
+                    <span id="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-banner">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-scrim"></div>
+        <div class="hero-content">
+            <h1 data-i18n="siteTitle">تقارير الوعي الفكري</h1>
+            <a href="#reports" class="hero-btn" data-i18n="scrollBtn">التقارير</a>
+        </div>
+    </section>
+
+    <main id="reports" class="reports-section">
+        <div class="container">
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all" data-i18n="tabAll">الكل</button>
+                <button class="filter-btn" data-filter="national" data-i18n="tabNational">الوطن والمواطنة</button>
+                <button class="filter-btn" data-filter="peace" data-i18n="tabPeace">التسامح والسلام</button>
+                <button class="filter-btn" data-filter="digital" data-i18n="tabDigital">الأمان الرقمي</button>
+            </div>
+
+            <div class="cards-grid">
+                <article class="report-card" data-category="peace">
+                    <div class="card-thumb">
+                        <img src="تقرير-تفعيل-برنامج-يوم-التسامح-العالمي.jpeg" alt="تقرير تفعيل برنامج يوم التسامح العالمي" loading="lazy">
+                    </div>
+                    <h2 data-i18n="rep1">تقرير تفعيل برنامج يوم التسامح العالمي</h2>
+                </article>
+
+                <article class="report-card" data-category="national">
+                    <div class="card-thumb">
+                        <img src="تقرير-تفعيل-ندوة-مهددات-المواطنه.jpeg" alt="تقرير تفعيل ندوة مهددات المواطنة" loading="lazy">
+                    </div>
+                    <h2 data-i18n="rep2">تقرير تفعيل ندوة مهددات المواطنة</h2>
+                </article>
+
+                <article class="report-card" data-category="peace">
+                    <div class="card-thumb">
+                        <img src="تقرير-تنفيذ-ورشة-عمل-يوم-السلام-العالمي.jpeg" alt="تقرير تنفيذ ورشة عمل يوم السلام العالمي" loading="lazy">
+                    </div>
+                    <h2 data-i18n="rep3">تقرير تنفيذ ورشة عمل يوم السلام العالمي</h2>
+                </article>
+
+                <article class="report-card" data-category="digital">
+                    <div class="card-thumb">
+                        <img src="تقرير-حضور-ندوة-بوصله-الامان-في-عالم-الالعاب-الالكترونيه.jpeg" alt="تقرير حضور ندوة بوصلة الأمان في عالم الألعاب الإلكترونية" loading="lazy">
+                    </div>
+                    <h2 data-i18n="rep4">تقرير حضور ندوة بوصلة الأمان في عالم الألعاب الإلكترونية</h2>
+                </article>
+
+                <article class="report-card" data-category="national">
+                    <div class="card-thumb">
+                        <img src="تقرير-تفعيل-اليوم-الوطني-السعودي-96.jpeg" alt="تقرير تفعيل اليوم الوطني السعودي 96" loading="lazy">
+                    </div>
+                    <h2 data-i18n="rep5">تقرير تفعيل اليوم الوطني السعودي 96</h2>
+                </article>
+
+                <article class="report-card" data-category="peace">
+                    <div class="card-thumb">
+                        <img src="تقرير-حضور-ندوة-السلام-والتنميه-رساله-المملكه-العربية-السعودية.jpeg" alt="تقرير حضور ندوة السلام والتنمية رسالة المملكة العربية السعودية" loading="lazy">
+                    </div>
+                    <h2 data-i18n="rep6">تقرير حضور ندوة السلام والتنمية رسالة المملكة العربية السعودية</h2>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <h2 class="footer-title" data-i18n="footerTitle">تقارير الوعي الفكري</h2>
+            <div class="staff-row">
+                <div class="staff-box">
+                    <span data-i18n="roleCoordinator">منسقة الوعي الفكري</span>
+                    <strong data-i18n="nameCoordinator">أستاذه/حنان الحارثي</strong>
+                </div>
+                <div class="staff-box">
+                    <span data-i18n="rolePrincipal">مديرة المدرسه</span>
+                    <strong data-i18n="namePrincipal">استاذه /سحر الشهري</strong>
+                </div>
+                <div class="staff-box">
+                    <span data-i18n="roleVice">وكيلة المدرسه</span>
+                    <strong data-i18n="nameVice">استاذه/نوال الجعيد</strong>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="lightbox-close" class="lightbox-close" aria-label="إغلاق">&times;</button>
+        <div class="lightbox-box">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-title"></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
